@@ -11,7 +11,7 @@ C++ öğrenme yolculuğumun günlüğü. Her gün bir konu öğrenip buraya kıs
 - [x] Gün 4: Operatörler
 - [x] Gün 5: Koşullar (if, else, switch)
 - [x] Gün 6: Döngüler (for, while)
-- [ ] Gün 7: Hafta 1 tekrarı
+- [x] Gün 7: Hafta 1 tekrarı
 
 ### Hafta 2 — Fonksiyonlar ve Veriler
 - [ ] Gün 8: Fonksiyonlar
