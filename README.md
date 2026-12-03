@@ -15,7 +15,7 @@ C++ öğrenme yolculuğumun günlüğü. Her gün bir konu öğrenip buraya kıs
 
 ### Hafta 2 — Fonksiyonlar ve Veriler
 - [x] Gün 8: Fonksiyonlar
-- [ ] Gün 9: Fonksiyon overloading
+- [x] Gün 9: Fonksiyon overloading
 - [ ] Gün 10: Diziler
 - [ ] Gün 11: String'ler
 - [ ] Gün 12: Değer ve referansla çağırma
