@@ -18,7 +18,7 @@ C++ öğrenme yolculuğumun günlüğü. Her gün bir konu öğrenip buraya kıs
 - [x] Gün 9: Fonksiyon overloading
 - [x] Gün 10: Diziler
 - [x] Gün 11: String'ler
-- [ ] Gün 12: Değer ve referansla çağırma
+- [x] Gün 12: Değer ve referansla çağırma
 - [ ] Gün 13: Scope ve değişken ömrü
 - [ ] Gün 14: Hafta 2 tekrarı
 
