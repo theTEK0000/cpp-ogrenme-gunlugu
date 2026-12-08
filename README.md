@@ -20,7 +20,7 @@ C++ öğrenme yolculuğumun günlüğü. Her gün bir konu öğrenip buraya kıs
 - [x] Gün 11: String'ler
 - [x] Gün 12: Değer ve referansla çağırma
 - [x] Gün 13: Scope ve değişken ömrü
-- [ ] Gün 14: Hafta 2 tekrarı
+- [x] Gün 14: Hafta 2 tekrarı
 
 ### Hafta 3 — Nesne Yönelimli Programlama
 - [ ] Gün 15: Class ve nesne
