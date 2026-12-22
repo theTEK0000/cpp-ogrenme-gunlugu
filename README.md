@@ -25,7 +25,7 @@ C++ öğrenme yolculuğumun günlüğü. Her gün bir konu öğrenip buraya kıs
 ### Hafta 3 — Nesne Yönelimli Programlama
 - [x] Gün 15: Class ve nesne
 - [x] Gün 16: Üye değişkenler ve metotlar
-- [ ] Gün 17: Constructor ve destructor
+- [x] Gün 17: Constructor ve destructor
 - [ ] Gün 18: Encapsulation
 - [ ] Gün 19: Inheritance (kalıtım)
 - [ ] Gün 20: Polymorphism
