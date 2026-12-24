@@ -27,7 +27,7 @@ C++ öğrenme yolculuğumun günlüğü. Her gün bir konu öğrenip buraya kıs
 - [x] Gün 16: Üye değişkenler ve metotlar
 - [x] Gün 17: Constructor ve destructor
 - [x] Gün 18: Encapsulation
-- [ ] Gün 19: Inheritance (kalıtım)
+- [x] Gün 19: Inheritance (kalıtım)
 - [ ] Gün 20: Polymorphism
 - [ ] Gün 21: Hafta 3 tekrarı
 
