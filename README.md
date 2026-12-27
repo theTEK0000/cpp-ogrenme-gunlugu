@@ -32,7 +32,7 @@ C++ öğrenme yolculuğumun günlüğü. Her gün bir konu öğrenip buraya kıs
 - [x] Gün 21: Hafta 3 tekrarı
 
 ### Hafta 4 — İleri Konular
-- [ ] Gün 22: Pointer'lar
+- [x] Gün 22: Pointer'lar
 - [ ] Gün 23: Dinamik bellek (new, delete)
 - [ ] Gün 24: Struct ve enum
 - [ ] Gün 25: Vector ve STL'e giriş
