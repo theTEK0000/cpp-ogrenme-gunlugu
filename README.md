@@ -34,7 +34,7 @@ C++ öğrenme yolculuğumun günlüğü. Her gün bir konu öğrenip buraya kıs
 ### Hafta 4 — İleri Konular
 - [x] Gün 22: Pointer'lar
 - [x] Gün 23: Dinamik bellek (new, delete)
-- [ ] Gün 24: Struct ve enum
+- [x] Gün 24: Struct ve enum
 - [ ] Gün 25: Vector ve STL'e giriş
 - [ ] Gün 26: Template'ler
 - [ ] Gün 27: Hata yönetimi (try, catch)
