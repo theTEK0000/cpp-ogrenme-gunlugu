@@ -37,7 +37,7 @@ C++ öğrenme yolculuğumun günlüğü. Her gün bir konu öğrenip buraya kıs
 - [x] Gün 24: Struct ve enum
 - [x] Gün 25: Vector ve STL'e giriş
 - [x] Gün 26: Template'ler
-- [ ] Gün 27: Hata yönetimi (try, catch)
+- [x] Gün 27: Hata yönetimi (try, catch)
 - [ ] Gün 28: Dosya okuma ve yazma
 - [ ] Gün 29: Final proje
 - [ ] Gün 30: Genel tekrar
