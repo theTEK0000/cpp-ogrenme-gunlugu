@@ -38,6 +38,6 @@ C++ öğrenme yolculuğumun günlüğü. Her gün bir konu öğrenip buraya kıs
 - [x] Gün 25: Vector ve STL'e giriş
 - [x] Gün 26: Template'ler
 - [x] Gün 27: Hata yönetimi (try, catch)
-- [ ] Gün 28: Dosya okuma ve yazma
+- [x] Gün 28: Dosya okuma ve yazma
 - [ ] Gün 29: Final proje
 - [ ] Gün 30: Genel tekrar
